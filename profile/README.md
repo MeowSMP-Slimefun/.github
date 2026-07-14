@@ -1,8 +1,8 @@
 <div align="center">
 
-# MeowSMP.net
+# MeowSMP.net Plugins Development
 
-Phát triển các plugin, addon và công cụ dành cho Minecraft server.
+Phát triển các plugins, addon và công cụ dành cho máy chủ MeowSMP.net
 
 [Website](https://meowsmp.net/)
 ·
@@ -12,21 +12,16 @@ Phát triển các plugin, addon và công cụ dành cho Minecraft server.
 
 ## Giới thiệu
 
-Chúng tôi xây dựng và duy trì các dự án mã nguồn mở dành cho hệ sinh thái
-Minecraft và Slimefun.
+Chúng tôi xây dựng và duy trì các dự án plugins/addons dành cho hệ sinh thái
+MeowSMP.net và Slimefun.
 
-Mục tiêu của organization:
-
-- Tạo các plugin ổn định và dễ sử dụng.
-- Tối ưu hiệu năng cho server đông người chơi.
-- Duy trì tài liệu cài đặt và cấu hình rõ ràng.
-- Khuyến khích đóng góp từ cộng đồng.
 
 ## Hỗ trợ
 
-Khi gặp lỗi, hãy tạo Issue tại repository tương ứng và cung cấp:
+Khi có lỗi xảy ra, hãy tạo Issue tại repository tương ứng và cung cấp:
 
 - Phiên bản Minecraft
+- Phiên bản Slimefun
 - Phiên bản Java
 - Phiên bản plugin
 - Log hoặc stack trace
