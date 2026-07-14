@@ -1,6 +1,6 @@
 <div align="center">
 
-# TÊN ORGANIZATION
+# MeowSMP.net
 
 Phát triển các plugin, addon và công cụ dành cho Minecraft server.
 
@@ -21,17 +21,6 @@ Mục tiêu của organization:
 - Tối ưu hiệu năng cho server đông người chơi.
 - Duy trì tài liệu cài đặt và cấu hình rõ ràng.
 - Khuyến khích đóng góp từ cộng đồng.
-
-## Dự án nổi bật
-
-### FastMachines
-
-Hệ thống máy móc được tối ưu hóa dành cho Slimefun.
-
-- Hiệu năng tốt
-- Hỗ trợ nhiều loại công thức
-- Dễ dàng mở rộng
-- Phù hợp với server production
 
 ## Hỗ trợ
 
